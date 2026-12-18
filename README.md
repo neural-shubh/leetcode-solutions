@@ -23,6 +23,7 @@ A collection of LeetCode questions
 | [0312-burst-balloons](https://github.com/neural-shubh/leetcode-solutions/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/neural-shubh/leetcode-solutions/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/neural-shubh/leetcode-solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0416-partition-equal-subset-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0494-target-sum) |
 | [0622-design-circular-queue](https://github.com/neural-shubh/leetcode-solutions/tree/master/0622-design-circular-queue) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/neural-shubh/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/neural-shubh/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0778-swim-in-rising-water](https://github.com/neural-shubh/leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/neural-shubh/leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Greedy
@@ -101,6 +103,7 @@ A collection of LeetCode questions
 | ------- |
 | [0049-group-anagrams](https://github.com/neural-shubh/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/neural-shubh/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/neural-shubh/leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## String
 |  |
@@ -203,6 +206,7 @@ A collection of LeetCode questions
 | [0312-burst-balloons](https://github.com/neural-shubh/leetcode-solutions/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/neural-shubh/leetcode-solutions/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/neural-shubh/leetcode-solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0416-partition-equal-subset-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0494-target-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/neural-shubh/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -472,4 +476,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/neural-shubh/leetcode-solutions/tree/master/0322-coin-change) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 <!---LeetCode Topics End-->
