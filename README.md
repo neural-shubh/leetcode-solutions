@@ -33,6 +33,7 @@ A collection of LeetCode questions
 | [0739-daily-temperatures](https://github.com/neural-shubh/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/neural-shubh/leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/neural-shubh/leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0994-rotting-oranges](https://github.com/neural-shubh/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/neural-shubh/leetcode-solutions/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/neural-shubh/leetcode-solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0567-permutation-in-string](https://github.com/neural-shubh/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0649-dota2-senate](https://github.com/neural-shubh/leetcode-solutions/tree/master/0649-dota2-senate) |
+| [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [1143-longest-common-subsequence](https://github.com/neural-shubh/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/neural-shubh/leetcode-solutions/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/neural-shubh/leetcode-solutions/tree/master/2246-longest-path-with-different-adjacent-characters) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions
 | [0787-cheapest-flights-within-k-stops](https://github.com/neural-shubh/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0834-sum-of-distances-in-tree](https://github.com/neural-shubh/leetcode-solutions/tree/master/0834-sum-of-distances-in-tree) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0968-binary-tree-cameras](https://github.com/neural-shubh/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1143-longest-common-subsequence](https://github.com/neural-shubh/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -429,10 +432,12 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 ## Bitmask
 |  |
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 ## Minimax
 |  |
 | ------- |
@@ -495,4 +500,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/neural-shubh/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 <!---LeetCode Topics End-->
