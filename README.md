@@ -35,6 +35,7 @@ A collection of LeetCode questions
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/neural-shubh/leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0994-rotting-oranges](https://github.com/neural-shubh/leetcode-solutions/tree/master/0994-rotting-oranges) |
+| [1000-minimum-cost-to-merge-stones](https://github.com/neural-shubh/leetcode-solutions/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/neural-shubh/leetcode-solutions/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/neural-shubh/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/neural-shubh/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/neural-shubh/leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1000-minimum-cost-to-merge-stones](https://github.com/neural-shubh/leetcode-solutions/tree/master/1000-minimum-cost-to-merge-stones) |
 ## Two Pointers
 |  |
 | ------- |
@@ -221,6 +223,7 @@ A collection of LeetCode questions
 | [0847-shortest-path-visiting-all-nodes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0968-binary-tree-cameras](https://github.com/neural-shubh/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
+| [1000-minimum-cost-to-merge-stones](https://github.com/neural-shubh/leetcode-solutions/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1143-longest-common-subsequence](https://github.com/neural-shubh/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/neural-shubh/leetcode-solutions/tree/master/1857-largest-color-value-in-a-directed-graph) |
