@@ -38,6 +38,7 @@ A collection of LeetCode questions
 | [1000-minimum-cost-to-merge-stones](https://github.com/neural-shubh/leetcode-solutions/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/neural-shubh/leetcode-solutions/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/neural-shubh/leetcode-solutions/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/neural-shubh/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/neural-shubh/leetcode-solutions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1514-path-with-maximum-probability](https://github.com/neural-shubh/leetcode-solutions/tree/master/1514-path-with-maximum-probability) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions
 | [1000-minimum-cost-to-merge-stones](https://github.com/neural-shubh/leetcode-solutions/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1143-longest-common-subsequence](https://github.com/neural-shubh/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/neural-shubh/leetcode-solutions/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/neural-shubh/leetcode-solutions/tree/master/1857-largest-color-value-in-a-directed-graph) |
 ## Monotonic Stack
 |  |
