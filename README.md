@@ -36,6 +36,7 @@ A collection of LeetCode questions
 | [0739-daily-temperatures](https://github.com/neural-shubh/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/neural-shubh/leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/neural-shubh/leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0875-koko-eating-bananas](https://github.com/neural-shubh/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0943-find-the-shortest-superstring](https://github.com/neural-shubh/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0994-rotting-oranges](https://github.com/neural-shubh/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/neural-shubh/leetcode-solutions/tree/master/1000-minimum-cost-to-merge-stones) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions
 | [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0778-swim-in-rising-water](https://github.com/neural-shubh/leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/neural-shubh/leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0875-koko-eating-bananas](https://github.com/neural-shubh/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Greedy
 |  |
