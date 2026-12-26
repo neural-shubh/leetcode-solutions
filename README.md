@@ -26,6 +26,7 @@ A collection of LeetCode questions
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/neural-shubh/leetcode-solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0416-partition-equal-subset-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/neural-shubh/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0494-target-sum) |
 | [0525-contiguous-array](https://github.com/neural-shubh/leetcode-solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/neural-shubh/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/neural-shubh/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0435-non-overlapping-intervals](https://github.com/neural-shubh/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0649-dota2-senate](https://github.com/neural-shubh/leetcode-solutions/tree/master/0649-dota2-senate) |
 ## Hash Table
 |  |
@@ -123,6 +125,7 @@ A collection of LeetCode questions
 | [0049-group-anagrams](https://github.com/neural-shubh/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/neural-shubh/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
+| [0435-non-overlapping-intervals](https://github.com/neural-shubh/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/neural-shubh/leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/neural-shubh/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## String
@@ -232,6 +235,7 @@ A collection of LeetCode questions
 | [0337-house-robber-iii](https://github.com/neural-shubh/leetcode-solutions/tree/master/0337-house-robber-iii) |
 | [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0416-partition-equal-subset-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/neural-shubh/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0494-target-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/neural-shubh/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0834-sum-of-distances-in-tree](https://github.com/neural-shubh/leetcode-solutions/tree/master/0834-sum-of-distances-in-tree) |
