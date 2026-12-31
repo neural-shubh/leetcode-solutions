@@ -19,6 +19,7 @@ A collection of LeetCode questions
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/neural-shubh/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/neural-shubh/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 | [0238-product-of-array-except-self](https://github.com/neural-shubh/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0307-range-sum-query-mutable](https://github.com/neural-shubh/leetcode-solutions/tree/master/0307-range-sum-query-mutable) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions
 | ------- |
 | [0049-group-anagrams](https://github.com/neural-shubh/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/neural-shubh/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 | [0354-russian-doll-envelopes](https://github.com/neural-shubh/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0435-non-overlapping-intervals](https://github.com/neural-shubh/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0721-accounts-merge](https://github.com/neural-shubh/leetcode-solutions/tree/master/0721-accounts-merge) |
@@ -219,12 +221,14 @@ A collection of LeetCode questions
 | [0004-median-of-two-sorted-arrays](https://github.com/neural-shubh/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/neural-shubh/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/neural-shubh/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/neural-shubh/leetcode-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/neural-shubh/leetcode-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/neural-shubh/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/neural-shubh/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0778-swim-in-rising-water](https://github.com/neural-shubh/leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/neural-shubh/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -515,6 +519,7 @@ A collection of LeetCode questions
 ## Ordered Set
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/neural-shubh/leetcode-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/neural-shubh/leetcode-solutions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 ## Binary Search Tree
@@ -579,11 +584,13 @@ A collection of LeetCode questions
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/neural-shubh/leetcode-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/neural-shubh/leetcode-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Segment Tree
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/neural-shubh/leetcode-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/neural-shubh/leetcode-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Sqrt Decomposition
@@ -594,4 +601,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/neural-shubh/leetcode-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Sweep Line
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/neural-shubh/leetcode-solutions/tree/master/0218-the-skyline-problem) |
 <!---LeetCode Topics End-->
